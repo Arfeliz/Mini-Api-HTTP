@@ -1,0 +1,10 @@
+[
+    {"id":1, "name":"Ana", "email":"ana@mail.com"},
+    {"id":2, "name":"Luis", "email":"luis@mail.com"},
+    {"id":3, "name":"María", "email":"maria@mail.com"},
+    {"id":4, "name":"Carlos", "email":"carlos@mail.com"},
+    {"id":5, "name":"Lucía", "email":"lucia@mail.com"},
+    {"id":6, "name":"Diego", "email":"diego@mail.com"},
+    {"id":7, "name":"Sofía", "email":"sofia@mail.com"},
+    {"id":8, "name":"Jorge", "email":"jorge@mail.com"}
+]
